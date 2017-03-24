@@ -1,1 +1,11 @@
-Coming soon...
+get -> "/student/:legajo"
+post -> "/student"
+get -> "/subjects/:year"
+get -> "/subjects/:token/:year"
+get -> "/subjectsOccupation/:year"
+post -> "/subject"
+get -> "/survey/:studentID/:year"
+post -> "/survey"
+get -> "/surveysCompletition/:year"
+get -> "/getLastActiveYear"
+get -> "/getAllYears"
