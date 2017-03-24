@@ -1,5 +1,4 @@
-# API
-
+# API Desarrollada para la primera etapa
 
 ### get -> "/student/:legajo"
 Trae la info de un estudiante por legajo. No está bajo ninguna seguridad. 
@@ -23,11 +22,14 @@ Guarda una nueva materia. Sin seguridad.
 Muestra la encuesta de un estudiante para un semestre en particular. No contempla seguridad.
 
 ### post -> "/survey"
+Guarda una encuesta. Falta la seguridad.
 
+### get -> "/surveysCompletition/:year"
+Trae la cantidad de encuestas completas por semestre. 
 
-get -> "/surveysCompletition/:year"
+### get -> "/getLastActiveYear"
+Muestra el semestre activo.
 
-get -> "/getLastActiveYear"
-
-get -> "/getAllYears"
+### get -> "/getAllYears"
+Muestra todos los semestres.
 
