@@ -3,6 +3,9 @@ Para Dockerizar la app primero tenemos que encontrar la manera de compilar y cor
 * Ahora podemos correr en nuestra consola el .jar para tener la app funcionando.
 
 
+
+
 ## Links útiles
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
 * http://thediscoblog.com/blog/2014/06/13/docker-containers-with-gradle-in-4-steps/
+* https://hub.docker.com/_/java/
