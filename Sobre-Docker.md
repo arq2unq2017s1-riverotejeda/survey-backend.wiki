@@ -9,3 +9,4 @@ Para Dockerizar la app primero tenemos que encontrar la manera de compilar y cor
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
 * http://thediscoblog.com/blog/2014/06/13/docker-containers-with-gradle-in-4-steps/
 * https://hub.docker.com/_/java/
+* https://zeroturnaround.com/rebellabs/docker-for-java-developers-how-to-sandbox-your-app-in-a-clean-environment/
