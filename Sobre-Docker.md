@@ -45,6 +45,7 @@ Detallamos el comando que hay que correr cuando levantemos la imagen de Docker.
 > docker images
 
 esto nos muestra las imágenes disponibles. La que tenga el tag 'survey' será la de nuestro proyecto. El ID de esa imagen (id_img) es el que va a identificarla.
+
 4. Para levantar la imagen, corremos:
 > docker run -p 9090:9090 id_img
 
