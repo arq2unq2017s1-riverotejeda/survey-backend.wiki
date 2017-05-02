@@ -15,8 +15,10 @@ Luego, dependiendo del usuario debemos incluir un token:
 
 En Heroku, para el director:
 > **X-Director-Token** = estaesmiclave
+
 (Para dev local deben guardar uno)
 
  En Heroku,  para el estudiante:
 > **X-Student-Token** = [B@32490071
+
 (Para dev local deben guardar uno y la respuesta de la request será el token generado)
