@@ -60,3 +60,4 @@ Con estos pasos la app estará corriendo en localhost:9090.
 * https://zeroturnaround.com/rebellabs/docker-for-java-developers-how-to-sandbox-your-app-in-a-clean-environment/
 * https://gordonlesti.com/building-a-gradle-docker-image/
 * https://docs.docker.com/get-started/part2/#dockerfile
+* https://www.digitalocean.com/community/tutorials/docker-explained-using-dockerfiles-to-automate-building-of-images
