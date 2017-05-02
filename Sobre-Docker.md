@@ -14,13 +14,15 @@ Armamos una imagen que tenga java8.
 Instalamos Gradle
 
 > ENV GRADLE_HOME /opt/gradle-3.3
+
 > ENV PATH $PATH:/opt/gradle-3.3/bin
 
 Y seteamos sus variables de entorno
 
-MAINTAINER unq 
+
 
 > COPY [".", "/usr/src/survey"]
+
 > WORKDIR /usr/src/survey
 
 Copiamos nuestro código y accedemos a la carpeta.
