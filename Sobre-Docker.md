@@ -51,6 +51,8 @@ esto nos muestra las imágenes disponibles. La que tenga el tag 'survey' será l
 
 Con '-p 9090:9090' estamos bindeando nuestro puerto 9090 al 9090 de la imagen de docker (donde nosotras exponemos nuestros servicios, tanto en la Dockerfile como en nuestra application.conf).
 
+Con estos pasos la app estará corriendo en localhost:9090. 
+
 ## Links útiles
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
 * http://thediscoblog.com/blog/2014/06/13/docker-containers-with-gradle-in-4-steps/
