@@ -73,30 +73,33 @@ Con las dos imágenes de Docker (app y db) armamos un docker-compose para no ten
 Para ello tuvimos que subir ambas imágenes a DockerHub (https://hub.docker.com/u/mtejeda/).
 Luego, el docker-compose queda así:
 
+
      version: '2'
 
      services:
 
      app:
 
-    image: mtejeda/survey4
-
-    environment:
-
-      MONGO_URL: "mongodb://db/unq"
-
-    depends_on:
-
-      - db
-
-    ports:
-
-      - "9090:9090"
+        image: mtejeda/survey4
+    
+        environment:
+    
+          MONGO_URL: "mongodb://db/unq"
+    
+        depends_on:
+    
+          - db
+    
+        ports:
+    
+          - "9090:9090"
 
 
      db:
 
-    image: mtejeda/mongo_survey
+         image: mtejeda/mongo_survey
+
+
 
 
 ## Links útiles
