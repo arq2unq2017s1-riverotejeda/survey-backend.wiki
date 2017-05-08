@@ -73,11 +73,11 @@ Con las dos imágenes de Docker (app y db) armamos un docker-compose para no ten
 Para ello tuvimos que subir ambas imágenes a DockerHub (https://hub.docker.com/u/mtejeda/).
 Luego, el docker-compose queda así:
 
- version: '2'
+     version: '2'
 
- services:
+     services:
 
-  app:
+     app:
 
     image: mtejeda/survey4
 
@@ -97,8 +97,6 @@ Luego, el docker-compose queda así:
    db:
 
     image: mtejeda/mongo_survey
-
-
 
 ## Links útiles
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
