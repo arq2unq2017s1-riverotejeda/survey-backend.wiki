@@ -94,9 +94,10 @@ Luego, el docker-compose queda así:
       - "9090:9090"
 
 
-   db:
+     db:
 
     image: mtejeda/mongo_survey
+
 
 ## Links útiles
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
