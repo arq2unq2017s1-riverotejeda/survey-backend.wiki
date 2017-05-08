@@ -55,6 +55,18 @@ Con '-p 9090:9090' estamos bindeando nuestro puerto 9090 al 9090 de la imagen de
 
 Con estos pasos la app estará corriendo en localhost:9090. 
 
+## Dockerfile para Mongo
+
+Creamos también una Dockerfile para MongoDB. 
+Para levantarla es lo mismo que con la imagen de la aplicación: (desde la carpeta docker_mongo en la raíz de nuestra app)
+
+> docker build . --tag 'mdb'
+> docker run -p 27017:27017 id_img
+
+Con estos pasos el mongo estará corriendo en localhost:27017. 
+
+
+
 ## Links útiles
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
 * http://thediscoblog.com/blog/2014/06/13/docker-containers-with-gradle-in-4-steps/
