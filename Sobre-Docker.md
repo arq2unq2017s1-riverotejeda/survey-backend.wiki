@@ -67,15 +67,15 @@ Para levantarla es lo mismo que con la imagen de la aplicación: (desde la carpe
 Con estos pasos el mongo estará corriendo en localhost:27017. 
 
 
-#Docker Compose
+# Docker Compose
 Con las dos imágenes de Docker (app y db) armamos un docker-compose para no tener que buildear ninguna imagen a mano.
 
 Para ello tuvimos que subir ambas imágenes a DockerHub (https://hub.docker.com/u/mtejeda/).
 Luego, el docker-compose queda así:
 
-version: '2'
+ version: '2'
 
-services:
+ services:
 
   app:
 
@@ -94,7 +94,7 @@ services:
       - "9090:9090"
 
 
-  db:
+   db:
 
     image: mtejeda/mongo_survey
 
