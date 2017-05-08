@@ -61,6 +61,7 @@ Creamos también una Dockerfile para MongoDB.
 Para levantarla es lo mismo que con la imagen de la aplicación: (desde la carpeta docker_mongo en la raíz de nuestra app)
 
 > docker build . --tag 'mdb'
+
 > docker run -p 27017:27017 id_img
 
 Con estos pasos el mongo estará corriendo en localhost:27017. 
