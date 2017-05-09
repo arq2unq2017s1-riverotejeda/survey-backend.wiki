@@ -100,7 +100,15 @@ Luego, el docker-compose queda así:
          image: mtejeda/mongo_survey
 
 
+## Correr nuestro compose
 
+Para correr nuestra app sin descargar ningún repo o buildear ninguna imagen, simplemente copiamos el código de detallado arriba en un archivo que se llame docker-compose.yml. 
+
+Luego, con la consola en el directorio en que creamos el archivo, ejecutamos:
+
+> docker-compose up
+
+La app estará en localhost:9090
 
 ## Links útiles
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
