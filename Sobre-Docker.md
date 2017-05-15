@@ -110,6 +110,9 @@ Luego, con la consola en el directorio en que creamos el archivo, ejecutamos:
 
 La app estará en localhost:9090
 
+Las requests que se hagan a la APP estarán con la configuración de Heroku (usar los headers correspondientes)
+
+
 ## Links útiles
 * http://rick-hightower.blogspot.com.ar/2015/05/using-docker-gradle-to-create-java.html
 * http://thediscoblog.com/blog/2014/06/13/docker-containers-with-gradle-in-4-steps/
