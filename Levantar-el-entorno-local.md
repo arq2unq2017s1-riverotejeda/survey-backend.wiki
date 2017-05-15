@@ -52,4 +52,6 @@ La APP queda corriendo en localhost:9090
 
 Siempre corrimos los Tests desde la IDE que usamos. Puede ser Eclipse o IDEA.
 
+Los Tests levantan por su cuenta el entorno y lo bajan cuando terminan de ejercutarse. Solamente tiene que haber un MongoDB corriendo.
+
 Tenemos como TODO encontrar la manera de correrlos con Gradle dentro de nuestro Container.
