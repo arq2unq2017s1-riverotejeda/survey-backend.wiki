@@ -28,6 +28,9 @@ Para correr nuestra APP de manera local es necesario el siguiente software insta
 
 ## Correr la APP
 
+Tener MongoDB corriendo.
+
+
 Clonar desde git: 
 
 > git clone https://github.com/arq2unq2017s1-riverotejeda/survey-backend.git
