@@ -25,3 +25,22 @@ Para correr nuestra APP de manera local es necesario el siguiente software insta
 > echo "deb http://repo.mongodb.org/apt/ubuntu $(cat /etc/lsb-release | grep DISTRIB_CODENAME | cut -d= -f2)/mongodb-org/3.2 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-3.2.list
 
 > apt-get update && apt-get install -y mongodb-org
+
+## Correr la APP
+
+Clonar desde git: 
+
+> git clone https://github.com/arq2unq2017s1-riverotejeda/survey-backend.git
+
+Desde el directorio de la aplicación, ejecutar:
+
+> gradle stage
+
+para descargar todas las dependencias.
+
+Una vez que termina de trabajar, correr la APP con:
+
+> java -jar -Denv=local /dir-de-la-app/build/libs/survey-all.jar
+
+La APP queda corriendo en localhost:9090
+
