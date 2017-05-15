@@ -14,4 +14,4 @@ Se puede ver la versión de la APP en:
 
 > https://studentsurvey-backend.herokuapp.com/private/version
 
-Con los headers adecuados (detallados en esta wiki) se puede utilizar cualquiera de los servicios.
+Con los headers adecuados (detallados en 'Info básica para correr la APP') se puede utilizar cualquiera de los servicios.
