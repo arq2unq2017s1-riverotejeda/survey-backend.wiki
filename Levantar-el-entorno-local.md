@@ -47,3 +47,9 @@ Una vez que termina de trabajar, correr la APP con:
 
 La APP queda corriendo en localhost:9090
 
+
+## Correr los tests
+
+Siempre corrimos los Tests desde la IDE que usamos. Puede ser Eclipse o IDEA.
+
+Tenemos como TODO encontrar la manera de correrlos con Gradle dentro de nuestro Container.
