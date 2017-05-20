@@ -29,7 +29,7 @@ Acceder por navegador a:
 
 > http://127.0.0.1:8089
 
-Completar con cuántos usuarios y requests por cada uno se quiere medir el servicio.
+Completar con cuántos usuarios en total y cuántos usuarios por segundo se quiere correr la app.
 
 Esto es en caso de que el archivo que contenga nuestro test se llame locustfile.py. Más adelante vamos a tener que crear tests con diferentes nombres (uno para cada operación que quedamos medir). En ese caso, habría que especificar en la línea de comandos el archivo que queremos que corra nuestro test con '-f'.
 
