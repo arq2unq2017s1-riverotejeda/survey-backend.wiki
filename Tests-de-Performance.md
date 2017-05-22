@@ -16,7 +16,7 @@ O seguir las instrucciones en:
 > http://docs.locust.io/en/latest/installation.html
 
 ## Correr los tests
-Con la app corriendo (ya sea local, o con Docker) acceder a nuestra carpeta: 'locust' desde la consola.
+Con la app corriendo (ya sea local, o con Docker -levantando el docker-compose) acceder a nuestra carpeta: 'locust' desde la consola.
 
 Luego tipear (asumiendo que nuestra APP está corriendo en localhost:9090/):
 
