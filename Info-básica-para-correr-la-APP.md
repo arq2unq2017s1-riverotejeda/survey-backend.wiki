@@ -5,7 +5,7 @@ En el header debemos incluir siempre el app-name y el hash para el mismo.
 
 > /private/version
 
-#### Ver las materias para cierto año (headers de la app (dev-tes, docker o heroku):
+#### Ver las materias para cierto año (headers de la app (dev-tes, docker o heroku)):
 
 > /public/subjects/201301
 
