@@ -2,6 +2,52 @@ Para Dockerizar la app primero tenemos que encontrar la manera de compilar y cor
 * Corremos el gradle stage  que nos creará nuestras clases compiladas y un .jar. 
 * Ahora podemos correr en nuestra consola el .jar para tener la app funcionando.
 
+# Docker Compose
+Con las dos imágenes de Docker (app y db) armamos un docker-compose para no tener que buildear ninguna imagen a mano.
+
+Para ello tuvimos que subir ambas imágenes a DockerHub (https://hub.docker.com/u/mtejeda/).
+Luego, el docker-compose queda así:
+
+
+     version: '2'
+
+     services:
+
+     app:
+
+        image: mtejeda/survey4
+    
+        environment:
+    
+          MONGO_URL: "mongodb://db/unq"
+    
+        depends_on:
+    
+          - db
+    
+        ports:
+    
+          - "9090:9090"
+
+
+     db:
+
+         image: mtejeda/mongo_survey
+
+
+## Correr nuestro compose
+
+Para correr nuestra app sin descargar ningún repo o buildear ninguna imagen, simplemente copiamos el código de detallado arriba en un archivo que se llame docker-compose.yml. 
+
+Luego, con la consola en el directorio en que creamos el archivo, ejecutamos:
+
+> docker-compose up
+
+La app estará en localhost:9090
+
+Las requests que se hagan a la APP funcionarán bajo la configuración de Docker (usar los headers correspondientes)
+
+
 ## Nuestra Dockerfile
 > FROM java:8
 
@@ -67,50 +113,6 @@ Para levantarla es lo mismo que con la imagen de la aplicación: (desde la carpe
 Con estos pasos el mongo estará corriendo en localhost:27017. 
 
 
-# Docker Compose
-Con las dos imágenes de Docker (app y db) armamos un docker-compose para no tener que buildear ninguna imagen a mano.
-
-Para ello tuvimos que subir ambas imágenes a DockerHub (https://hub.docker.com/u/mtejeda/).
-Luego, el docker-compose queda así:
-
-
-     version: '2'
-
-     services:
-
-     app:
-
-        image: mtejeda/survey4
-    
-        environment:
-    
-          MONGO_URL: "mongodb://db/unq"
-    
-        depends_on:
-    
-          - db
-    
-        ports:
-    
-          - "9090:9090"
-
-
-     db:
-
-         image: mtejeda/mongo_survey
-
-
-## Correr nuestro compose
-
-Para correr nuestra app sin descargar ningún repo o buildear ninguna imagen, simplemente copiamos el código de detallado arriba en un archivo que se llame docker-compose.yml. 
-
-Luego, con la consola en el directorio en que creamos el archivo, ejecutamos:
-
-> docker-compose up
-
-La app estará en localhost:9090
-
-Las requests que se hagan a la APP estarán con la configuración de Heroku (usar los headers correspondientes)
 
 
 ## Links útiles
