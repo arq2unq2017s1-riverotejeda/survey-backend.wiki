@@ -56,3 +56,5 @@ Utilizar los headers correspondientes (heroku, dev-test o docker), y agregar al 
 `  "token": "estaesmiclave"`
 
 `}`
+
+El *X-Director-Token* será en este caso: estaesmiclave.
