@@ -46,8 +46,13 @@ Para el estudiante:
 Utilizar los headers correspondientes (heroku, dev-test o docker), y agregar al header un JSON con los siguientes datos:
 
 >{
+
 >  "name": "Gabriela",
+
 >  "last_name": "Arevalo",
+
 >  "email": "ga@unq.com",
+
 >  "token": "estaesmiclave"
+
 >}
