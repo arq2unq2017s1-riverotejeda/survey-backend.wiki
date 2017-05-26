@@ -1,4 +1,4 @@
-En el header debemos incluir siempre el app-name y el hash para el mismo.
+``En el header debemos incluir siempre el app-name y el hash para el mismo.
 
 
 ## Headers
@@ -45,14 +45,14 @@ Para el estudiante:
 
 Utilizar los headers correspondientes (heroku, dev-test o docker), y agregar al header un JSON con los siguientes datos:
 
->{
+`>{`
 
->  "name": "Gabriela",
+`>  "name": "Gabriela",`
 
->  "last_name": "Arevalo",
+`>  "last_name": "Arevalo",`
 
->  "email": "ga@unq.com",
+`>  "email": "ga@unq.com",`
 
->  "token": "estaesmiclave"
+`>  "token": "estaesmiclave"`
 
->}
+`>}`
