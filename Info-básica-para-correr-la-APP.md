@@ -1,13 +1,4 @@
 En el header debemos incluir siempre el app-name y el hash para el mismo.
-## Requests comunes
-
-#### Sin ningun header, podemos pedir la versión de la APP en:
-
-> /private/version
-
-#### Ver las materias para cierto año (headers de la app (dev-tes, docker o heroku)):
-
-> /public/subjects/201301
 
 
 ## Headers
@@ -29,3 +20,34 @@ Para el estudiante:
 
 > **X-Secure-Key** = y9Y4mw9v5HK5kMp5PaFn4NrAztGlP9rt
 
+
+### Para docker:
+> **X-App-Name** = docker
+
+> **X-Secure-Key** = rtidn2sDxg1U2u0xGWR9vkPPP33lGflu
+
+
+**Para docker y dev-test, deberán guardar un director con su clave para poder realizar otras operaciones.
+
+## Requests comunes
+
+#### Sin ningun header, podemos pedir la versión de la APP en:
+
+> /private/version
+
+#### Ver las materias para cierto año (headers de la app (dev-tes, docker o heroku)):
+
+> /public/subjects/201301
+
+#### Guardar un director
+
+> /private/director
+
+Utilizar los headers correspondientes (heroku, dev-test o docker), y agregar al header un JSON con los siguientes datos:
+
+>{
+>  "name": "Gabriela",
+>  "last_name": "Arevalo",
+>  "email": "ga@unq.com",
+>  "token": "estaesmiclave"
+>}
