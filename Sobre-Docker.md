@@ -1,6 +1,3 @@
-Para Dockerizar la app primero tenemos que encontrar la manera de compilar y correr nuestro programa.
-* Corremos el gradle stage  que nos creará nuestras clases compiladas y un .jar. 
-* Ahora podemos correr en nuestra consola el .jar para tener la app funcionando.
 
 # Docker Compose
 Con las dos imágenes de Docker (app y db) armamos un docker-compose para no tener que buildear ninguna imagen a mano.
@@ -49,6 +46,12 @@ Las requests que se hagan a la APP funcionarán bajo la configuración de Docker
 
 
 ## Nuestra Dockerfile
+Para Dockerizar la app primero tenemos que encontrar la manera de compilar y correr nuestro programa.
+* Corremos el gradle stage  que nos creará nuestras clases compiladas y un .jar. 
+* Ahora podemos correr en nuestra consola el .jar para tener la app funcionando.
+
+
+
 > FROM java:8
 
 Armamos una imagen que tenga java8.
