@@ -58,3 +58,5 @@ Utilizar los headers correspondientes (heroku, dev-test o docker), y agregar al 
 `}`
 
 El *X-Director-Token* será en este caso: estaesmiclave.
+
+Con el token del director se pueden guardar materias, alumnos, entre otros. Ver las requests disponibles en nuestra API.
