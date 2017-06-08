@@ -43,7 +43,7 @@ para descargar todas las dependencias.
 
 Una vez que termina de trabajar, correr la APP con:
 
-> java -jar -Denv=local /dir-de-la-app/build/libs/survey-all.jar
+> java -jar -Denv=local -Dnewrelic.environment=development -javaagent:/dir-de-la-app/newrelic/newrelic.jar /dir-de-la-app/build/libs/survey-all.jar
 
 La APP queda corriendo en localhost:9090
 
