@@ -21,7 +21,10 @@ El instructivo para correr los tests se encuentra [aquí](https://github.com/arq
 
 ## Ver los resultados
 Los tests se ejecutan desde el browser en la URL: http://localhost:8089. Allí se elige cuántos usuarios concurrentes queremos. 
+
 Una vez que el test inicia, se pueden ver los resultados en runtime de lo que va ocurriendo: requests, fails, Median,	Average, Min, Max, Content Size, reqs/sec para cada request que realiza nuestro test.
 Desde esa misma URL se detiene el test con un botón que dice "STOP". 
+
 En las diferentes pestañas de la web se pueden ver los errores o excepciones y se pueden descargar informes en CSV con la info del test que corrimos.
+
 ![](https://drive.google.com/open?id=0Bz8oA87grYiycmw0N0ZCaVhjQlk)
