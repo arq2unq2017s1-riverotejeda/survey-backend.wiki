@@ -27,4 +27,4 @@ Desde esa misma URL se detiene el test con un botón que dice "STOP".
 
 En las diferentes pestañas de la web se pueden ver los errores o excepciones y se pueden descargar informes en CSV con la info del test que corrimos.
 
-![](https://drive.google.com/open?id=0Bz8oA87grYiycmw0N0ZCaVhjQlk)
+La pantalla se ve así: [https://drive.google.com/open?id=0Bz8oA87grYiycmw0N0ZCaVhjQlk](https://drive.google.com/open?id=0Bz8oA87grYiycmw0N0ZCaVhjQlk)
