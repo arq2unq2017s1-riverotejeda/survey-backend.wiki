@@ -1,4 +1,4 @@
-``En el header debemos incluir siempre el app-name y el hash para el mismo.
+En el header debemos incluir siempre el app-name y el hash para el mismo.
 
 
 ## Headers
