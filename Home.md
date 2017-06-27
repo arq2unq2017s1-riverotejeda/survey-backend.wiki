@@ -17,4 +17,4 @@
   * [Librato](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Integraciones#librato)
 
 
-Todas nuestras tareas las pueden ver en nuestro tablero de [Trello](https://trello.com/b/hDOG9Qyg/arquitectura2)
+Dejamos un tablero de [Trello](https://trello.com/b/hDOG9Qyg/arquitectura2) con todas las tareas que fuimos ejecutando durante el trabajo.
