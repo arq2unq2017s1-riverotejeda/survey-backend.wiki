@@ -15,6 +15,8 @@
   * [Logback](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Integraciones#logback) 
   * [NewRelic](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Integraciones#new-relic)
   * [Librato](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Integraciones#librato)
-
+* HA
+  * [Dockerización](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Dockerizaci%C3%B3n-HA)
+  * [Test](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Test-HA)
 
 Dejamos un tablero de [Trello](https://trello.com/b/hDOG9Qyg/arquitectura2) con todas las tareas que fuimos ejecutando durante el trabajo.
