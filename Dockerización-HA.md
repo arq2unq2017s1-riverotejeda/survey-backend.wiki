@@ -59,3 +59,5 @@ vamos a levantar la app con todas sus instancias corriendo en localhost:80
 
 ### Links Útiles
 https://github.com/docker/dockercloud-haproxy
+
+https://stackoverflow.com/questions/35110146/can-anyone-explain-docker-sock/35110344
