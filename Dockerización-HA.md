@@ -2,41 +2,27 @@
 
 Para trabajar con HA, agregamos una imagen de Docker de HAProxy en nuestro docker-compose. Eso se encarga de balancear la carga de la app.
 
-`version: '2'`
+```json
+version: '2'
 
-`services:`
-
-  `app1:`
-
-    `image: mtejeda/survey4`
-
-    `environment:`
-
-      `MONGO_URL: "mongodb://db/unq"`
-
-    `depends_on:`
-
-      `- db`
-
-  `db:`
-
-    `image: mtejeda/mongo_survey`
-
-  `lb:`
-
-    `image: dockercloud/haproxy`
-
-    `links:`
-
-      `- app1`
-
-    `volumes:`
-
-      `- /var/run/docker.sock:/var/run/docker.sock`
-
-    `ports:`
-
-      `- 80:80`
+services:
+  app1:
+    image: mtejeda/survey4
+    environment:
+      MONGO_URL: "mongodb://db/unq"
+    depends_on:
+      - db
+  db:
+    image: mtejeda/mongo_survey
+  lb:
+    image: dockercloud/haproxy
+    links:
+      - app1
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - 80:80
+```
 
 En el compose usamos un sólo servicio de nuestra aplicación porque después vamos a escalarla desde Docker directamente, sin necesidad de crear varias aplicaciones.
 
