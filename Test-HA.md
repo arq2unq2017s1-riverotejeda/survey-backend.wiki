@@ -1,1 +1,1 @@
-Coming soon
+Se pueden ver los reportes de los tests es nuestro [drive](https://drive.google.com/drive/folders/0Bz8oA87grYiyQWFscTFFMmNiZHM)
