@@ -1,4 +1,4 @@
-# Documentación
+# Index
 * Aplicación
   * [Técnica](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Levantar-el-entorno-local)
   * [Negocio](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/API-(Negocio)#api-desarrollada-para-la-primera-etapa)
