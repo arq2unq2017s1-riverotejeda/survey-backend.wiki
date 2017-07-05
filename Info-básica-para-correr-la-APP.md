@@ -1,4 +1,10 @@
-En el header debemos incluir siempre el app-name y el hash para el mismo.
+## Levantar la aplicación
+Desde la home de nuestra APP, se levanta la app con Docker: 
+
+> docker-compose up
+
+La app queda corriendo en http://localhost:80
+
 
 
 ## Headers
