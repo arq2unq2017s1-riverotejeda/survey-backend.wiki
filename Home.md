@@ -2,6 +2,7 @@
 * Aplicación
   * [Técnica](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Levantar-el-entorno-local)
   * [Negocio](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/API-(Negocio)#api-desarrollada-para-la-primera-etapa)
+  * [Info para correr la APP](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Info-b%C3%A1sica-para-correr-la-APP)
 * [Arquitectura](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Arquitectura)
 * [Test de integración](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Levantar-el-entorno-local#correr-los-tests)
 * [Dockerización](https://github.com/arq2unq2017s1-riverotejeda/survey-backend/wiki/Sobre-Docker)
